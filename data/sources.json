@@ -10,7 +10,7 @@
       "revision": "d0b76e382442e63df688e9c37016f596223c8aff",
       "licence": "MPL-2.0",
       "attribution": "EcoLogits (https://ecologits.ai), ecologits/data/models.json, release 0.11.3, MPL-2.0.",
-      "note": "Model type and parameter counts. For closed models these are EcoLogits' estimates (its 'model-arch-not-released' warning) and are marked estimated here. EcoLogits' speeds come from OpenRouter; we don't copy them."
+      "note": "Not copied into model entries: MPL-2.0 applies to whole files, so its values would change the licence of our files. An entry names the same model through its `ecologits` field; read EcoLogits' estimates there. For closed models they are estimates (its 'model-arch-not-released' warning). EcoLogits' speeds come from OpenRouter."
     },
     {
       "id": "model-card",
@@ -60,6 +60,14 @@
       "licence": "facts"
     },
     {
+      "id": "anthropic-deprecations",
+      "title": "Claude model deprecations",
+      "publisher": "Anthropic",
+      "kind": "provider_page",
+      "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+      "licence": "facts"
+    },
+    {
       "id": "google-gemini-pricing",
       "title": "Gemini API pricing",
       "publisher": "Google",
@@ -69,6 +77,14 @@
       "note": "ai.google.dev/gemini-api/docs/pricing redirects here. Paid tier, text input."
     },
     {
+      "id": "google-gemini-deprecations",
+      "title": "Gemini API deprecations",
+      "publisher": "Google",
+      "kind": "provider_page",
+      "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+      "licence": "facts"
+    },
+    {
       "id": "openai-pricing",
       "title": "OpenAI API pricing",
       "publisher": "OpenAI",
@@ -76,6 +92,15 @@
       "url": "https://developers.openai.com/api/docs/pricing",
       "licence": "facts",
       "note": "platform.openai.com/docs/pricing redirects here. Standard tier."
+    },
+    {
+      "id": "openai-deprecations",
+      "title": "OpenAI API deprecations",
+      "publisher": "OpenAI",
+      "kind": "provider_page",
+      "url": "https://developers.openai.com/api/docs/deprecations",
+      "licence": "facts",
+      "note": "platform.openai.com/docs/deprecations redirects here."
     },
     {
       "id": "xai-pricing",

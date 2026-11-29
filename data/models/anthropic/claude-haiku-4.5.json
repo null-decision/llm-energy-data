@@ -9,28 +9,7 @@
     "name": "claude-haiku-4-5-20251001",
     "version": "0.11.3"
   },
-  "architecture": {
-    "type": {
-      "value": "dense",
-      "source": "ecologits-0.11.3",
-      "checked_at": "2026-11-15",
-      "estimated": true
-    },
-    "total_params_b": {
-      "min": 10,
-      "max": 35,
-      "source": "ecologits-0.11.3",
-      "checked_at": "2026-11-15",
-      "estimated": true
-    },
-    "active_params_b": {
-      "min": 10,
-      "max": 35,
-      "source": "ecologits-0.11.3",
-      "checked_at": "2026-11-15",
-      "estimated": true
-    }
-  },
+  "architecture": {},
   "speeds": [],
   "tokens_per_task": [],
   "prices": [

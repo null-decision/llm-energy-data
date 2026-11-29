@@ -4,32 +4,20 @@
   "name": "Claude Sonnet 4.5",
   "developer": "anthropic",
   "open_weights": false,
+  "lifecycle": {
+    "status": "deprecated",
+    "shutdown_date": "2026-11-30",
+    "source": "anthropic-deprecations",
+    "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+    "checked_at": "2026-11-15",
+    "note": "Retired from the Claude API: claude-sonnet-4-5-20250929."
+  },
   "ecologits": {
     "provider": "anthropic",
     "name": "claude-sonnet-4-5-20250929",
     "version": "0.11.3"
   },
-  "architecture": {
-    "type": {
-      "value": "moe",
-      "source": "ecologits-0.11.3",
-      "checked_at": "2026-11-15",
-      "estimated": true
-    },
-    "total_params_b": {
-      "value": 440,
-      "source": "ecologits-0.11.3",
-      "checked_at": "2026-11-15",
-      "estimated": true
-    },
-    "active_params_b": {
-      "min": 44,
-      "max": 132,
-      "source": "ecologits-0.11.3",
-      "checked_at": "2026-11-15",
-      "estimated": true
-    }
-  },
+  "architecture": {},
   "speeds": [],
   "tokens_per_task": [],
   "prices": [
@@ -132,8 +120,5 @@
       "source": "lmarena-leaderboard",
       "checked_at": "2026-11-15"
     }
-  ],
-  "notes": [
-    "Anthropic retires claude-sonnet-4-5-20250929 from the Claude API on 2026-11-30 (model deprecations page, checked 2026-11-15)."
   ]
 }

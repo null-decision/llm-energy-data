@@ -9,28 +9,7 @@
     "name": "gemini-3.5-flash-lite",
     "version": "0.11.3"
   },
-  "architecture": {
-    "type": {
-      "value": "dense",
-      "source": "ecologits-0.11.3",
-      "checked_at": "2026-11-15",
-      "estimated": true
-    },
-    "total_params_b": {
-      "min": 30,
-      "max": 105,
-      "source": "ecologits-0.11.3",
-      "checked_at": "2026-11-15",
-      "estimated": true
-    },
-    "active_params_b": {
-      "min": 30,
-      "max": 105,
-      "source": "ecologits-0.11.3",
-      "checked_at": "2026-11-15",
-      "estimated": true
-    }
-  },
+  "architecture": {},
   "speeds": [],
   "tokens_per_task": [],
   "prices": [

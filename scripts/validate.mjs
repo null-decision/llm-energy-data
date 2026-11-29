@@ -98,6 +98,8 @@ const latestDate = new Date(Date.now() + 24 * 60 * 60 * 1000).toISOString().slic
 // --- Sources ------------------------------------------------------------------------------------------------
 
 const sourceIds = new Set();
+// MPL-2.0 applies to whole files, so values under it would change the licence of an entry: entries link them instead.
+const linkOnlySourceIds = new Set();
 const sourcesFile = readJson(SOURCES_FILE);
 if (sourcesFile) {
   checkFormatting(SOURCES_FILE, sourcesFile.text, sourcesFile.json);
@@ -106,6 +108,7 @@ if (sourcesFile) {
   for (const source of sourcesFile.json.sources ?? []) {
     if (sourceIds.has(source.id)) report(SOURCES_FILE, `source id "${source.id}" is listed twice`);
     sourceIds.add(source.id);
+    if (source.licence === 'MPL-2.0') linkOnlySourceIds.add(source.id);
   }
 }
 
@@ -134,6 +137,9 @@ for (const file of modelFiles) {
     const namesSource = value && typeof value === 'object' && 'source' in value;
     if (!namesSource) continue;
     if (!sourceIds.has(value.source)) report(file, `${path}/source "${value.source}" is not in data/sources.json`);
+    if (linkOnlySourceIds.has(value.source)) {
+      report(file, `${path} copies a value from "${value.source}" (MPL-2.0): link the entry instead, as \`ecologits\` does`);
+    }
     if (value.checked_at > latestDate) report(file, `${path}/checked_at ${value.checked_at} is in the future`);
     if ('min' in value && value.min > value.max) report(file, `${path} has min above max`);
   }

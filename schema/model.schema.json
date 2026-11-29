@@ -16,6 +16,7 @@
     "name": { "description": "The model's name as its developer writes it.", "type": "string", "minLength": 1 },
     "developer": { "description": "Who trained the model, lowercase. Not always who serves it.", "type": "string", "pattern": "^[a-z0-9-]+$" },
     "open_weights": { "description": "Whether the developer publishes the weights.", "type": "boolean" },
+    "lifecycle": { "$ref": "#/$defs/lifecycle" },
     "ecologits": { "$ref": "#/$defs/ecologits_ref" },
     "architecture": { "$ref": "#/$defs/architecture" },
     "speeds": { "type": "array", "items": { "$ref": "#/$defs/speed" } },
@@ -59,8 +60,28 @@
       "allOf": [{ "$ref": "#/$defs/provenance" }, { "$ref": "#/$defs/number_or_range" }],
       "unevaluatedProperties": false
     },
+    "lifecycle": {
+      "description": "The developer has deprecated the model or will shut it down, as its deprecation page states. No lifecycle means the developer serves the model normally, as far as we know.",
+      "type": "object",
+      "allOf": [
+        { "$ref": "#/$defs/provenance" },
+        {
+          "type": "object",
+          "required": ["status"],
+          "properties": {
+            "status": {
+              "description": "'deprecated': still answers, but the developer has announced its end or routes its calls to another model. 'shut_down': no longer served.",
+              "enum": ["deprecated", "shut_down"]
+            },
+            "shutdown_date": { "description": "The day the developer says it stops serving the model.", "$ref": "#/$defs/date" },
+            "replacement": { "description": "The model the developer names as the replacement, or routes calls to.", "type": "string", "minLength": 1 }
+          }
+        }
+      ],
+      "unevaluatedProperties": false
+    },
     "ecologits_ref": {
-      "description": "The same model in EcoLogits' models.json, for people who use EcoLogits.",
+      "description": "The same model in EcoLogits' models.json. For closed models, read EcoLogits' parameter estimates there: this table doesn't copy them, because MPL-2.0 applies to whole files.",
       "type": "object",
       "required": ["provider", "name", "version"],
       "additionalProperties": false,

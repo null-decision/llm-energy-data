@@ -9,27 +9,7 @@
     "name": "gemini-3.8-flash",
     "version": "0.11.3"
   },
-  "architecture": {
-    "type": {
-      "value": "moe",
-      "source": "ecologits-0.11.3",
-      "checked_at": "2026-11-15",
-      "estimated": true
-    },
-    "total_params_b": {
-      "value": 750,
-      "source": "ecologits-0.11.3",
-      "checked_at": "2026-11-15",
-      "estimated": true
-    },
-    "active_params_b": {
-      "min": 75,
-      "max": 200,
-      "source": "ecologits-0.11.3",
-      "checked_at": "2026-11-15",
-      "estimated": true
-    }
-  },
+  "architecture": {},
   "speeds": [],
   "tokens_per_task": [],
   "prices": [

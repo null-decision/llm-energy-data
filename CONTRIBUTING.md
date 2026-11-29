@@ -27,7 +27,7 @@ If you can't open a pull request, [open an issue](https://github.com/null-decisi
 - Any source with a non-commercial (NC) or no-derivatives (ND) licence, or with terms that don't allow republishing.
 - Data about anyone's users or traffic, even aggregated, unless it comes as a separate, documented dataset that its owner has agreed to publish.
 
-Good licences are CC0, CC BY, MIT, Apache-2.0 and MPL-2.0. Prices, parameter counts and file sizes read from a provider's public page are single facts, and their `url` is the credit.
+Good licences are CC0, CC BY, MIT and Apache-2.0. Data under MPL-2.0, such as EcoLogits' `models.json`, is linked rather than copied, because MPL-2.0 applies to whole files. Prices, parameter counts and file sizes read from a provider's public page are single facts, and their `url` is the credit.
 
 ## Measurements
 

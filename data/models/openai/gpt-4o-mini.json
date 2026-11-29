@@ -4,33 +4,20 @@
   "name": "GPT-4o mini",
   "developer": "openai",
   "open_weights": false,
+  "lifecycle": {
+    "status": "deprecated",
+    "shutdown_date": "2027-01-14",
+    "source": "openai-deprecations",
+    "url": "https://developers.openai.com/api/docs/deprecations",
+    "checked_at": "2026-11-15",
+    "note": "Snapshot gpt-4o-mini-2024-07-18."
+  },
   "ecologits": {
     "provider": "openai",
     "name": "gpt-4o-mini",
     "version": "0.11.3"
   },
-  "architecture": {
-    "type": {
-      "value": "dense",
-      "source": "ecologits-0.11.3",
-      "checked_at": "2026-11-15",
-      "estimated": true
-    },
-    "total_params_b": {
-      "min": 8,
-      "max": 28,
-      "source": "ecologits-0.11.3",
-      "checked_at": "2026-11-15",
-      "estimated": true
-    },
-    "active_params_b": {
-      "min": 8,
-      "max": 28,
-      "source": "ecologits-0.11.3",
-      "checked_at": "2026-11-15",
-      "estimated": true
-    }
-  },
+  "architecture": {},
   "speeds": [],
   "tokens_per_task": [],
   "prices": [
@@ -109,8 +96,5 @@
       "source": "lmarena-leaderboard",
       "checked_at": "2026-11-15"
     }
-  ],
-  "notes": [
-    "OpenAI shuts down gpt-4o-mini (gpt-4o-mini-2024-07-18) on 2027-01-14 (deprecations page, checked 2026-11-15)."
   ]
 }

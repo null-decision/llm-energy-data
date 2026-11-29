@@ -4,32 +4,20 @@
   "name": "Gemini 3.7 Flash",
   "developer": "google",
   "open_weights": false,
+  "lifecycle": {
+    "status": "deprecated",
+    "replacement": "gemini-3.8-flash",
+    "source": "google-gemini-deprecations",
+    "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+    "checked_at": "2026-11-15",
+    "note": "API requests for gemini-3.7-flash are routed to gemini-3.8-flash."
+  },
   "ecologits": {
     "provider": "google_genai",
     "name": "gemini-3.7-flash",
     "version": "0.11.3"
   },
-  "architecture": {
-    "type": {
-      "value": "moe",
-      "source": "ecologits-0.11.3",
-      "checked_at": "2026-11-15",
-      "estimated": true
-    },
-    "total_params_b": {
-      "value": 750,
-      "source": "ecologits-0.11.3",
-      "checked_at": "2026-11-15",
-      "estimated": true
-    },
-    "active_params_b": {
-      "min": 75,
-      "max": 200,
-      "source": "ecologits-0.11.3",
-      "checked_at": "2026-11-15",
-      "estimated": true
-    }
-  },
+  "architecture": {},
   "speeds": [],
   "tokens_per_task": [],
   "prices": [],
@@ -98,6 +86,6 @@
     }
   ],
   "notes": [
-    "Google has deprecated gemini-3.7-flash: API requests for it are routed to gemini-3.8-flash, and the price page no longer lists it (checked 2026-11-15). No page states the rate routed requests are billed at, so this entry has no price."
+    "The price page no longer lists gemini-3.7-flash (checked 2026-11-15). No page states the rate routed requests are billed at, so this entry has no price."
   ]
 }
